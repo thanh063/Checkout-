@@ -1,0 +1,26 @@
+Tên đồ án: Checkout / Quản lý bán hàng
+MSSV - Họ tên: 2212461 - Ngô Công Thành
+
+Kho GitHub: https://github.com/thanh063/Checkout-
+Nhánh chính: main
+Commit nộp: <điền hash cuối cùng khi nộp>
+Ngày commit: <yyyy-MM-dd HH:mm:ss>
+
+Công nghệ: Java 17, Swing, SQLite, JDBC, SLF4J
+Thư mục nộp: Source/, ThucThi/, Database/, Doc/
+Cách build: javac -cp out;ThucThi\sqlite-jdbc-3.45.2.0.jar;ThucThi\slf4j-api-2.0.13.jar;ThucThi\slf4j-simple-2.0.13.jar -d out @sources.txt
+Cách chạy GUI: java -cp out;ThucThi\sqlite-jdbc-3.45.2.0.jar;ThucThi\slf4j-api-2.0.13.jar;ThucThi\slf4j-simple-2.0.13.jar -Ddb.path="Database\shop.db" com.shop.app.GuiMain
+Script chạy: ThucThi\run.bat
+
+Chức năng chính:
+- CRUD sản phẩm (SQLite), tìm kiếm realtime
+- Giỏ hàng; chiến lược giá (Strategy), hóa đơn (Decorator)
+- VAT 10%, Ship theo vùng; lưu hóa đơn (txt)
+
+Cấu hình cần thiết:
+- JDK 17+, sqlite-jdbc-3.45.x, slf4j-api-2.0.13, slf4j-simple-2.0.13
+
+Thẻ/Release: v1.0 (nếu có)
+License: MIT
+Người thực hiện: 2212461 - Ngô Công Thành
+Liên hệ: <email/sđt>

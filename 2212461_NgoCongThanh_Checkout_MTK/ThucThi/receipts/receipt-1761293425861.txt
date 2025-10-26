@@ -1,0 +1,7 @@
+RECEIPT
+- Deodorant x6 = 270000
+Subtotal: 270000
+Amount: 327000
+VAT: 32700 (10%)
+Shipping: 30000
+QR: pay.shop/ORDER123

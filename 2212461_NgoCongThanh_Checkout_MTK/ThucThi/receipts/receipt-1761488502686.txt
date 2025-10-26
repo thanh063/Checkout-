@@ -1,0 +1,7 @@
+RECEIPT
+- Shampoo x4 = 280000
+Subtotal: 280000
+Amount: 338000
+VAT: 33800 (10%)
+Shipping: 30000
+QR: pay.shop/ORDER123
